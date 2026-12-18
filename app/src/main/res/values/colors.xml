@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Modern classic cool blue theme -->
+    <color name="bg">#F4F6F9</color>
+    <color name="bg_alt">#FFFFFF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_high">#EAF0F6</color>
+    <color name="outline">#E2E8F0</color>
+    <color name="accent">#1E3A5F</color>
+    <color name="accent_2">#3B6998</color>
+    <color name="tint">#EAF0F6</color>
+    <color name="gold">#C89B3C</color>
+    <color name="teal">#2A7D76</color>
+    <color name="crimson">#B4474B</color>
+    <color name="seat_taken">#A3AFC2</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="success">#2A7D76</color>
+</resources>

@@ -1,0 +1,25 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# materi kuliah, bukan bagian source code
+/Materi/
+
+# not part of the source code
+/Project.docx
+/Screenshots/
+/Laporan_Cinema_Ticket.docx
+~$*.docx
+/README.md
